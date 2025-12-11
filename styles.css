@@ -1,0 +1,107 @@
+body {
+    background: #00080e;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial;
+}
+
+.wrapper {
+    background: #111;
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 750px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.freq-box {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+#freq-slider {
+    width: 180px;
+}
+
+.piano-keys {
+    position: relative;
+    display: flex;
+    margin-top: 20px;
+}
+
+.key {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.white {
+    width: 70px;
+    height: 260px;
+    background: white;
+    color: black;
+    border: 1px solid #000;
+}
+
+.black {
+    width: 45px;
+    height: 160px;
+    background: black;
+    color: white;
+    position: absolute;
+    border-radius: 0 0 4px 4px;
+}
+
+/* Posiciones de teclas negras */
+.key.black[data-n="1"]  { left: 50px; }  /* DO# */
+.key.black[data-n="3"]  { left: 120px; } /* RE# */
+.key.black[data-n="6"]  { left: 260px; } /* FA# */
+.key.black[data-n="8"]  { left: 330px; } /* SOL# */
+.key.black[data-n="10"] { left: 400px; } /* LA# */
+
+.key.active {
+    background: #7ab3ff !important;
+}
+.wave-box {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: white;
+}
+.controls {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 20px;
+}
+
+.osc1-controls, .osc2-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background: #222;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+}
+
+.osc1-controls label, .osc2-controls label {
+    font-size: 14px;
+}
+
+.osc1-controls input[type="range"], .osc2-controls input[type="range"], 
+.osc1-controls select, .osc2-controls select {
+    width: 150px;
+}
+
+
